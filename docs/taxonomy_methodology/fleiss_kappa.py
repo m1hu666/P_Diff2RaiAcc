@@ -2,7 +2,7 @@
 """Compute three-coder Fleiss' kappa for the failure annotations.
 
 Usage:
-  python fleiss_kappa.py coder_a.csv coder_b.csv coder_c.csv failure_annotations.csv
+  python fleiss_kappa.py researcher_a.csv researcher_b.csv researcher_c.csv ../../FINAL-CODEBOOK/failure_annotations.csv
 
 The coder sheets are pre-discussion verification responses. Each response is
 converted to a category as follows:
@@ -129,7 +129,7 @@ def main(paths):
 if __name__ == '__main__':
     if len(sys.argv) != 5:
         raise SystemExit(
-            'usage: python fleiss_kappa.py coder_a.csv coder_b.csv '
-            'coder_c.csv failure_annotations.csv'
+            'usage: python fleiss_kappa.py researcher_a.csv researcher_b.csv '
+            'researcher_c.csv ../../FINAL-CODEBOOK/failure_annotations.csv'
         )
     main(sys.argv[1:])

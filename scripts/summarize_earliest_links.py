@@ -193,7 +193,7 @@ def report_text(rows, summary, decisions_path, report):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ('a', 'b', 'c'):
-        parser.add_argument('--coder-'+name, type=Path, default=DOCS/f'coder_{name}.csv')
+        parser.add_argument('--coder-'+name, type=Path, default=DOCS/f'researcher_{name}.csv')
     parser.add_argument('--annotations', type=Path,
                         default=ROOT/'FINAL-CODEBOOK/failure_annotations.csv')
     parser.add_argument('--codebook', type=Path,

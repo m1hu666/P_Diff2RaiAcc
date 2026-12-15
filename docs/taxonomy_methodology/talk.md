@@ -1,8 +1,8 @@
 # Reconciled taxonomy decisions
 
 This page records the final decisions from the three-coder discussion. The
-coder responses and notes are available in the English `coder_a.csv`,
-`coder_b.csv`, and `coder_c.csv` transcriptions. The canonical trial diagnoses are in
+coder responses and notes are available in the English `researcher_a.csv`,
+`researcher_b.csv`, and `researcher_c.csv` transcriptions. The canonical trial diagnoses are in
 [`failure_annotations.csv`](../../FINAL-CODEBOOK/failure_annotations.csv).
 Rows not listed below retain their pre-discussion category. `V5` was added
 during reconciliation for evaluation-infrastructure failures; it was

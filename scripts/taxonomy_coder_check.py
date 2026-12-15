@@ -151,7 +151,7 @@ def prepare(args):
         rows.append(row)
     require(seen == set(canonical), 'Catalogue trials do not match canonical annotations')
 
-    targets = [args.output_dir / f'coder_{name}.csv' for name in CODER_NAMES]
+    targets = [args.output_dir / f'researcher_{name}.csv' for name in CODER_NAMES]
     existing = [str(path) for path in targets if path.exists()]
     require(not existing, 'Refusing to overwrite coder sheets: '+', '.join(existing))
     for path in targets:
@@ -699,9 +699,9 @@ def main():
     prepare_parser.set_defaults(function=prepare)
 
     compare_parser = subparsers.add_parser('compare', help='Validate and compare completed coder sheets')
-    compare_parser.add_argument('--coder-a', type=Path, default=DEFAULT_DOCS/'coder_a.csv')
-    compare_parser.add_argument('--coder-b', type=Path, default=DEFAULT_DOCS/'coder_b.csv')
-    compare_parser.add_argument('--coder-c', type=Path, default=DEFAULT_DOCS/'coder_c.csv')
+    compare_parser.add_argument('--coder-a', type=Path, default=DEFAULT_DOCS/'researcher_a.csv')
+    compare_parser.add_argument('--coder-b', type=Path, default=DEFAULT_DOCS/'researcher_b.csv')
+    compare_parser.add_argument('--coder-c', type=Path, default=DEFAULT_DOCS/'researcher_c.csv')
     compare_parser.add_argument('--annotations', type=Path, default=DEFAULT_ANNOTATIONS)
     compare_parser.add_argument('--codebook', type=Path, default=DEFAULT_CODEBOOK)
     compare_parser.add_argument('--comparison', type=Path, default=DEFAULT_DOCS/'coder_comparison.csv')

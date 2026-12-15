@@ -226,10 +226,10 @@ def draw(metric, name, xlabel, suggested_max, ticks, minor_interval, panel_capti
 
 
 draw('steps', 'rq2_steps_success_failure_consistent',
-     'Steps / attempt', 120, [0, 25, 50, 75, 100], 5,
+     'Steps / attempt', 120, [0, 50, 100], 5,
      '(a) Interaction steps')
 draw('cost', 'rq2_cost_success_failure_consistent',
-     'Est. cost (USD)', 2.5, [0, 0.5, 1.0, 1.5, 2.0], 0.1,
+     'Est. cost (USD)', 2.5, [0, 1.0,2.0], 0.1,
      '(b) Estimated API costs')
 
 print('Saved:', args.out_dir.resolve())

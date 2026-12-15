@@ -79,9 +79,9 @@ The failed tasks in this taxonomy check come from
 
 The submitted responses are provided as three English CSV transcriptions:
 
-- [coder_a.csv](coder_a.csv)
-- [coder_b.csv](coder_b.csv)
-- [coder_c.csv](coder_c.csv)
+- [researcher_a.csv](researcher_a.csv)
+- [researcher_b.csv](researcher_b.csv)
+- [researcher_c.csv](researcher_c.csv)
 
 The sheets contain the same 242 failed trials, with the earlier category in
 each row. The rows use the same task order and are matched by task, model,

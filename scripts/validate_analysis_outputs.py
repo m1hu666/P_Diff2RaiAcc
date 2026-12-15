@@ -169,7 +169,7 @@ def main():
     review_docs = args.data_root/'docs/taxonomy_methodology'
     coders = {}
     for name in ('a', 'b', 'c'):
-        with (review_docs/f'coder_{name}.csv').open() as stream:
+        with (review_docs/f'researcher_{name}.csv').open() as stream:
             records = list(csv.DictReader(stream))
         coders[name] = {(r['task_id'], r['model'], r['trial']): r for r in records}
         assert len(coders[name]) == len(records) == len(annotations)

@@ -58,9 +58,9 @@ the 40 trials whose final reconciled label in `failure_annotations.csv` is
 
 ```bash
 python docs/taxonomy_methodology/fleiss_kappa.py \
-  docs/taxonomy_methodology/coder_a.csv \
-  docs/taxonomy_methodology/coder_b.csv \
-  docs/taxonomy_methodology/coder_c.csv \
+  docs/taxonomy_methodology/researcher_a.csv \
+  docs/taxonomy_methodology/researcher_b.csv \
+  docs/taxonomy_methodology/researcher_c.csv \
   FINAL-CODEBOOK/failure_annotations.csv
 ```
 
